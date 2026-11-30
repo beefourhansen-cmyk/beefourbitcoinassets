@@ -35,19 +35,40 @@ facebook.com, 1455901236720799, DIRECT, c3e20eee3f780d68
 fbadmanager.com, 1455901236720799, DIRECT, f223c113d09e74fb
 facebook.com, 1061871660243301, DIRECT, c3e20eee3f780d68
 fbadmanager.com, 1061871660243301, DIRECT, f223c113d09e74fb
+facebook.com, 2151684642057803, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 2151684642057803, DIRECT, f223c113d09e74fb
+facebook.com, 1497553319072703, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 1497553319072703, DIRECT, f223c113d09e74fb
+facebook.com, 914871561691972, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 914871561691972, DIRECT, f223c113d09e74fb
+facebook.com, 1148939887564660, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 1148939887564660, DIRECT, f223c113d09e74fb
+facebook.com, 36963365706643125, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 36963365706643125, DIRECT, f223c113d09e74fb
+facebook.com, 1823002992467451, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 1823002992467451, DIRECT, f223c113d09e74fb
 OwnerDomain=beefourbitcoin.com
 #Pangle
 pangleglobal.com, 5039520, DIRECT
 bytedance.com, 8835029, DIRECT, a70f2eb040bb26f4
+bytedance.com, 8848241, DIRECT, a70f2eb040bb26f4
+bytedance.com, 8877493, DIRECT, a70f2eb040bb26f4
+bytedance.com, 8879654, DIRECT, a70f2eb040bb26f4
+bytedance.com, 8883738, DIRECT, a70f2eb040bb26f4
+bytedance.com, 8918154, DIRECT, a70f2eb040bb26f4
 bytedance.com, 8919440, DIRECT, a70f2eb040bb26f4
 bytedance.com, 8929673, DIRECT, a70f2eb040bb26f4
 pubmatic.com, 161490, RESELLER, 5d62403b186f2ac
 #Unity Ads
 unity.com, 3574409756872, DIRECT, 96cabb5fbdde37a7
 unity.com, 119238160, DIRECT, 96cabb5fbdde37a7
+unity.com, 800360761, DIRECT, 96cabb5fbdde37a7
+unity.com, 800360763, DIRECT, 96cabb5fbdde37a7
+unity.com, 800409147, DIRECT, 96cabb5fbdde37a7
 unity.com, 800429123, DIRECT, 96cabb5fbdde37a7
 #Liftoff (Vungle)
 vungle.com, 6ae1eb8e008cfe5bdcef675b, DIRECT, c107d686becd2d77
+vungle.com, 6ae1ef34b58cdcdd932887f2, DIRECT, c107d686becd2d77
 vungle.com, 6af02f6e87c6a6b64c8f6f9a, DIRECT, c107d686becd2d77
 #Add other networks if applicable
 #Resellers
