@@ -47,6 +47,16 @@ facebook.com, 36963365706643125, DIRECT, c3e20eee3f780d68
 fbadmanager.com, 36963365706643125, DIRECT, f223c113d09e74fb
 facebook.com, 1823002992467451, DIRECT, c3e20eee3f780d68
 fbadmanager.com, 1823002992467451, DIRECT, f223c113d09e74fb
+facebook.com, 859621250531118, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 859621250531118, DIRECT, f223c113d09e74fb
+facebook.com, 1295296205841373, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 1295296205841373, DIRECT, f223c113d09e74fb
+facebook.com, 925598503897864, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 925598503897864, DIRECT, f223c113d09e74fb
+facebook.com, 2196678561174771, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 2196678561174771, DIRECT, f223c113d09e74fb
+facebook.com, 4549479755312133, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 4549479755312133, DIRECT, f223c113d09e74fb
 OwnerDomain=beefourbitcoin.com
 #Pangle
 pangleglobal.com, 5039520, DIRECT
