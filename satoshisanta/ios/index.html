@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satoshi Santa for iOS — North Pole Reindeer Workshop | Support &amp; Privacy</title>
+  <meta name="description" content="Satoshi Santa for iOS — a cozy North Pole workshop idle game. Harness 12 reindeer, light the Daily Yule Fire, and collect Snow Globe ornaments." />
+  <style>
+    :root {
+      --bg: #07131e;
+      --surface: #0d1f30;
+      --border: rgba(232, 185, 79, 0.28);
+      --gold: #e8b94f;
+      --text: #f3f6fa;
+      --muted: #9eb3c7;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #122a40 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 880px; margin: 0 auto; padding: 36px 20px 64px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 16px; padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 24px; font-weight: 800; color: var(--gold); letter-spacing: 0.2px; }
+    nav a {
+      color: var(--text); text-decoration: none; margin-left: 18px;
+      font-size: 14px; font-weight: 600;
+    }
+    nav a:hover { color: var(--gold); }
+    .hero { padding: 36px 0 24px; }
+    h1 { font-size: 36px; line-height: 1.15; margin: 0 0 12px; }
+    .lead { font-size: 17px; color: var(--muted); max-width: 700px; margin: 0; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 16px; padding: 24px; margin-top: 24px;
+    }
+    h2 { margin: 0 0 12px; color: var(--gold); font-size: 22px; }
+    h3 { margin: 18px 0 6px; font-size: 16px; color: #fff; }
+    ul { padding-left: 20px; margin: 8px 0 0; }
+    li { margin-bottom: 8px; color: #dbe6f2; }
+    .note {
+      background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 12px; padding: 14px 16px; margin-top: 16px; font-size: 14px; color: #dbeeff;
+    }
+    a.link { color: var(--gold); }
+    .btn {
+      display: inline-block; margin-top: 12px; margin-right: 10px;
+      padding: 10px 18px; border-radius: 10px; font-weight: 700;
+      text-decoration: none; background: var(--gold); color: #07131e;
+    }
+    .btn.secondary { background: transparent; color: var(--gold); border: 1px solid var(--gold); }
+    footer {
+      margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border);
+      font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">Satoshi Santa — iOS</div>
+      <nav>
+        <a href="#features">Features</a>
+        <a href="#support">Support</a>
+        <a href="#privacy">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>North Pole Reindeer Workshop for iPhone</h1>
+      <p class="lead">
+        Harness 12 festive reindeer, keep the Daily Yule Fire glowing, spin the sleigh odometer, and mint collectible Snow Globe ornaments in a cozy holiday idle game by Bee Four Inc.
+      </p>
+      <div class="note">
+        <strong>Entertainment Only:</strong> All workshop points (“sats”) and Snow Globe ornaments in Satoshi Santa are purely fictional in-game collectibles with zero cash, monetary, or cryptocurrency value. The app does not mine cryptocurrency, hold funds, or offer payouts or withdrawals.
+      </div>
+    </section>
+
+    <section id="features" class="card">
+      <h2>Inside Satoshi Santa</h2>
+      <ul>
+        <li><strong>12 Reindeer to Harness:</strong> Wake Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donner, Blitzen, Rudolph, Aurora, Zephyr, and Frost with optional rewarded video ads. Harness all 12 simultaneously to trigger Full Aurora Overdrive.</li>
+        <li><strong>Daily Yule Fire &amp; Grace Holly Leaves:</strong> Check in daily to grow your holiday streak, protected by Grace Holly Leaves if you miss a day.</li>
+        <li><strong>Snow Globe Ornament Collection:</strong> Mint randomized holiday ornaments with transparent rarity odds — Common (60%), Rare (25%), Epic (12%), and Legendary (3%).</li>
+        <li><strong>Optional In-App Purchases (Apple StoreKit):</strong> Optional Workshop Companions (2x Santa Mint Bots, Solstice Ornament Stag, Polar Bear Express, Satoshi Stag, Father Satoshi Armada) and time-limited Aurora Passes (24 Hours, 3 Days, 7 Days) are available inside the Gift Shop and processed securely through Apple In-App Purchase.</li>
+      </ul>
+    </section>
+
+    <section id="support" class="card">
+      <h2>Support &amp; Report an Ad</h2>
+      <p>Need help with Satoshi Santa on iPhone, want to restore purchases, or need to report an inappropriate ad? Contact Bee Four Inc. directly:</p>
+      <p>
+        <a class="btn" href="mailto:support@beefourbitcoin.com?subject=Satoshi%20Santa%20iOS%20Support">Email Support</a>
+        <a class="btn secondary" href="mailto:support@beefourbitcoin.com?subject=Report%20an%20Ad%20-%20Satoshi%20Santa%20iOS">Report an Inappropriate Ad</a>
+      </p>
+      <p style="font-size: 14px; color: var(--muted); margin-top: 12px;">
+        Direct Email: <a class="link" href="mailto:support@beefourbitcoin.com">support@beefourbitcoin.com</a><br />
+        Developer: Bee Four Inc., Rimbey, AB, Canada
+      </p>
+    </section>
+
+    <section id="privacy" class="card">
+      <h2>Privacy Policy &amp; Terms of Use</h2>
+      <p style="font-size: 14px; color: var(--muted);">Effective December 11, 2026 &mdash; Bee Four Inc.</p>
+
+      <h3>1. Local-Only Game Data (No Account Required)</h3>
+      <p>Satoshi Santa does not require sign-in or account creation and never collects your name, email address, phone number, contacts, photos, or financial credentials. All gameplay progress — including sleigh odometer points, reindeer timers, streaks, and Snow Globe ornaments — is stored strictly on your device.</p>
+
+      <h3>2. Advertising &amp; App Tracking Transparency (ATT)</h3>
+      <p>To keep Satoshi Santa free to play, the app displays optional rewarded video ads, 300&times;250 banner ads, and app-open ads via Google AdMob and authorized mediation partners (Unity Ads, Meta Audience Network, Liftoff/Vungle, Pangle). On iOS, the app requests your explicit permission via Apple’s App Tracking Transparency (ATT) framework before accessing your device’s Advertising Identifier (IDFA) for personalized advertising. Paid features never depend on granting tracking consent. All third-party advertising partners are contractually required to provide the same or equal protection of user data as described in this policy.</p>
+
+      <h3>3. Data Retention, Revoking Consent &amp; Deletion</h3>
+      <p>Because game progress is stored locally on your device, deleting Satoshi Santa from your iPhone permanently removes all local app data. You can withdraw tracking permission at any time in <strong>iOS Settings &gt; Privacy &amp; Security &gt; Tracking</strong>, or email <a class="link" href="mailto:support@beefourbitcoin.com">support@beefourbitcoin.com</a> with any data inquiry or deletion request.</p>
+
+      <h3>4. In-App Purchases &amp; Fictional Points</h3>
+      <p>All optional in-app purchases on iOS are processed exclusively by Apple via StoreKit. Bee Four Inc. never sees or stores your payment details. Workshop “sats” and ornaments have no real-world cash or cryptocurrency value and cannot be exchanged, transferred, or withdrawn.</p>
+
+      <h3>5. Children’s Privacy</h3>
+      <p>Satoshi Santa is not directed to children under 13 and does not knowingly collect personal information from children.</p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Bee Four Inc.</span>
+      <a class="link" href="mailto:support@beefourbitcoin.com">support@beefourbitcoin.com</a>
+    </footer>
+  </div>
+</body>
+</html>
