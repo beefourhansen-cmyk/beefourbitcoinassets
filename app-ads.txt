@@ -57,6 +57,8 @@ facebook.com, 2196678561174771, DIRECT, c3e20eee3f780d68
 fbadmanager.com, 2196678561174771, DIRECT, f223c113d09e74fb
 facebook.com, 4549479755312133, DIRECT, c3e20eee3f780d68
 fbadmanager.com, 4549479755312133, DIRECT, f223c113d09e74fb
+facebook.com, 1180341531551989, DIRECT, c3e20eee3f780d68
+fbadmanager.com, 1180341531551989, DIRECT, f223c113d09e74fb
 OwnerDomain=beefourbitcoin.com
 #Pangle
 pangleglobal.com, 5039520, DIRECT
@@ -76,6 +78,7 @@ unity.com, 800360761, DIRECT, 96cabb5fbdde37a7
 unity.com, 800360763, DIRECT, 96cabb5fbdde37a7
 unity.com, 800409147, DIRECT, 96cabb5fbdde37a7
 unity.com, 800429123, DIRECT, 96cabb5fbdde37a7
+unity.com, 800545820, DIRECT, 96cabb5fbdde37a7
 #Liftoff (Vungle)
 vungle.com, 6ae1eb8e008cfe5bdcef675b, DIRECT, c107d686becd2d77
 vungle.com, 6ae1ef34b58cdcdd932887f2, DIRECT, c107d686becd2d77
