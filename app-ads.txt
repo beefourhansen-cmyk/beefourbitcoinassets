@@ -85,6 +85,10 @@ vungle.com, 6b288bfbe6d6304229eb480b, DIRECT, c107d686becd2d77
 vungle.com, 6ae1eb8e008cfe5bdcef675b, DIRECT, c107d686becd2d77
 vungle.com, 6ae1ef34b58cdcdd932887f2, DIRECT, c107d686becd2d77
 vungle.com, 6af02f6e87c6a6b64c8f6f9a, DIRECT, c107d686becd2d77
+liftoff.ai, 6b288bfbe6d6304229eb480b, DIRECT, c107d686becd2d77
+liftoff.ai, 6ae1eb8e008cfe5bdcef675b, DIRECT, c107d686becd2d77
+liftoff.ai, 6ae1ef34b58cdcdd932887f2, DIRECT, c107d686becd2d77
+liftoff.ai, 6af02f6e87c6a6b64c8f6f9a, DIRECT, c107d686becd2d77
 #Add other networks if applicable
 #Resellers
 152media.info, 152M312, RESELLER
