@@ -70,6 +70,7 @@ bytedance.com, 8883738, DIRECT, a70f2eb040bb26f4
 bytedance.com, 8918154, DIRECT, a70f2eb040bb26f4
 bytedance.com, 8919440, DIRECT, a70f2eb040bb26f4
 bytedance.com, 8929673, DIRECT, a70f2eb040bb26f4
+bytedance.com, 8964996, DIRECT, a70f2eb040bb26f4
 pubmatic.com, 161490, RESELLER, 5d62403b186f2ac
 #Unity Ads
 unity.com, 3574409756872, DIRECT, 96cabb5fbdde37a7
