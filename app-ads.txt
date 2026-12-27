@@ -95,6 +95,22 @@ liftoff.ai, 6b288bfbe6d6304229eb480b, DIRECT, c107d686becd2d77
 liftoff.ai, 6ae1eb8e008cfe5bdcef675b, DIRECT, c107d686becd2d77
 liftoff.ai, 6ae1ef34b58cdcdd932887f2, DIRECT, c107d686becd2d77
 liftoff.ai, 6af02f6e87c6a6b64c8f6f9a, DIRECT, c107d686becd2d77
+vungle.com, 6ae215eab58cdcdd932889fc, DIRECT, c107d686becd2d77
+liftoff.ai, 6ae215eab58cdcdd932889fc, DIRECT, c107d686becd2d77
+vungle.com, 6ae2b3a55677c35c47ed3bb5, DIRECT, c107d686becd2d77
+liftoff.ai, 6ae2b3a55677c35c47ed3bb5, DIRECT, c107d686becd2d77
+vungle.com, 6ae2b672b58cdcdd93288d83, DIRECT, c107d686becd2d77
+liftoff.ai, 6ae2b672b58cdcdd93288d83, DIRECT, c107d686becd2d77
+vungle.com, 6aedd94222af98b9635fdc27, DIRECT, c107d686becd2d77
+liftoff.ai, 6aedd94222af98b9635fdc27, DIRECT, c107d686becd2d77
+vungle.com, 6aedda7c22af98b9635fdc3b, DIRECT, c107d686becd2d77
+liftoff.ai, 6aedda7c22af98b9635fdc3b, DIRECT, c107d686becd2d77
+vungle.com, 6aeddba148accd587f275a61, DIRECT, c107d686becd2d77
+liftoff.ai, 6aeddba148accd587f275a61, DIRECT, c107d686becd2d77
+vungle.com, 6b2da8c1aee1d29700607b8b, DIRECT, c107d686becd2d77
+liftoff.ai, 6b2da8c1aee1d29700607b8b, DIRECT, c107d686becd2d77
+vungle.com, 6b2f96fab45924d0263c1841, DIRECT, c107d686becd2d77
+liftoff.ai, 6b2f96fab45924d0263c1841, DIRECT, c107d686becd2d77
 #Add other networks if applicable
 #Resellers
 152media.info, 152M312, RESELLER
