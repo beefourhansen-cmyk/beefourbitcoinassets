@@ -2554,6 +2554,15 @@ yahoo.com,59318,RESELLER,e1a5b5b6e3255540
 yango-ads.com, 326408375, DIRECT
 yandex.com, 326408375, DIRECT
 yandex.com, 302446435, DIRECT
+yango-ads.com, 339079813, DIRECT
+yandex.com, 339079813, DIRECT
+# Yandex Ads RESELLER chain (owner 2026-12-28)
+pubnative.net, 1017356, RESELLER, d641df8625486a7b
+smaato.com, 1100059831, RESELLER, 07bcf65f187117b4
+openx.com, 562423374, RESELLER, 6a698e2ec38604c6
+admanmedia.com, 2411, RESELLER
+spinx.biz, 1373698900, RESELLER
+zmaticoo.com, 5135375, RESELLER
 yandex.com, 63904735, RESELLER
 yandex.com,94923424,RESELLER
 yandex.com,97539269,RESELLER
