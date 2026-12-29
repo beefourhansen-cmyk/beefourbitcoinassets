@@ -2563,6 +2563,7 @@ openx.com, 562423374, RESELLER, 6a698e2ec38604c6
 admanmedia.com, 2411, RESELLER
 spinx.biz, 1373698900, RESELLER
 zmaticoo.com, 5135375, RESELLER
+bidmachine.io, 200, RESELLER
 yandex.com, 63904735, RESELLER
 yandex.com,94923424,RESELLER
 yandex.com,97539269,RESELLER
