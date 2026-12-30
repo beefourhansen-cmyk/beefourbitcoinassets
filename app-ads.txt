@@ -255,7 +255,7 @@ ads.vk.com, 18644219, RESELLER
 adsinteractive.com, 39993, RESELLER
 adsinteractive.com,69996,RESELLER
 adsinteractive.com,814370,RESELLER
-adsphere360.com, 1042770, RESELLER,
+adsphere360.com, 1042770, RESELLER
 adswizz.com, 561, RESELLER
 adswizz.com, entravision, RESELLER
 adsyield.com, 1069, RESELLER
@@ -2863,3 +2863,11 @@ video.unrulymedia.com, 3890682751, RESELLER, 98c21ef9a666c68b
 video.unrulymedia.com, 475093422, RESELLER, 98c21ef9a666c68b
 video.unrulymedia.com, 630415254, RESELLER, 98c21ef9a666c68b
 video.unrulymedia.com, 894246135, RESELLER, 98c21ef9a666c68b
+
+# Appodeal template lines - Joyous Jackpots (Appodeal app 793754 / publisher 264472) - added 2026-12-30
+bigo.sg,y0hkbizzwn,DIRECT
+bigo.sg,y0hkbizzwn,RESELLER
+pangleglobal.com, 45779, RESELLER
+pangleglobal.com, 5026198, RESELLER
+pangleglobal.com, 82832, RESELLER
+pangleglobal.com, 67894, RESELLER
